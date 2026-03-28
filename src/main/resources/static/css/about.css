@@ -1,0 +1,37 @@
+/* ===== ABOUT PAGE ===== */
+
+.about-section{
+padding:60px 40px;
+max-width:900px;
+margin:auto;
+}
+
+.about-text h2{
+margin-top:30px;
+}
+
+.about-text p{
+margin-top:10px;
+}
+
+.about-text ul{
+margin-top:15px;
+padding-left:20px;
+}
+
+.about-text li{
+margin-bottom:10px;
+}
+
+/* CTA SECTION */
+.about-cta{
+text-align:center;
+padding:60px;
+background:#1D3557;
+color:white;
+}
+
+.about-cta h2{
+color:white;
+margin-bottom:20px;
+}

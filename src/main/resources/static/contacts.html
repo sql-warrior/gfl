@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/contacts.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+  <a href="index.html">Grand Freight Logistics LLC</a>
+</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="quote.html">Quote</a>
+    <a href="contacts.html">Contact Us</a>
+  </nav>
+</header>
+
+<!-- Title -->
+<div class="contact-header">
+  <h1>Contact Us</h1>
+  <p>Feel free to contact us? submit your queries here and we will listen</p>
+</div>
+
+<!-- Main -->
+<div class="contact-wrapper">
+
+  <!-- LEFT -->
+  <div class="contact-left">
+
+    <div class="contact-card primary">
+      <h4>Call Us Directly At</h4>
+      <h2>(832) 616-9521</h2>
+      <a href="#" class="card-btn">Contact Us</a>
+    </div>
+
+    <div class="contact-card secondary">
+  <h4>REach out to us at: </h4>
+  <h3>grandfreightlogs@gmail.com</h3>
+  <a href="mailto:grandfreightlogs@gmail.com" class="card-btn" onclick="copyEmail()">
+    Contact Us
+  </a>
+</div>
+
+  </div>
+
+  <!-- RIGHT -->
+  <div class="contact-right">
+    <form id="contactForm" action="/contact" method="post">
+
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="tel" name="phone" placeholder="Phone">
+
+      <textarea name="message" placeholder="Your Message" required></textarea>
+
+      <button type="submit" class="btn">Send Message</button>
+
+    </form>
+  </div>
+
+</div>
+
+<footer>
+  <p>
+    <a href="index.html">Grand Freight Logistics LLC</a> | Houston, TX
+  </p>
+
+   <div class="footer-contact">
+  <p>📞 <a href="tel:18326169521">(832) 616-9521</a></p>
+  <p>✉️ <a href="mailto:loads@grandfreightlogisticsllc.com">loads@grandfreightlogisticsllc.com</a></p>
+</div>
+</footer>
+
+<script src="/js/contact.js"></script>
+</body>
+</html>

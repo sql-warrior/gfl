@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Freight Quote</title>
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/quote.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <a href="index.html">Grand Freight Logistics LLC</a>
+  </div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="quote.html">Quote</a>
+    <a href="contacts.html">Contact Us</a>
+  </nav>
+</header>
+
+<section class="page-header">
+  <h1>Request a Freight Quote</h1>
+</section>
+
+<section class="form-section">
+
+  <form id="quoteForm" action="/submitQuote" method="post">
+
+    <!-- LEFT / RIGHT GRID -->
+    <input type="text" name="name" placeholder="Full Name" required>
+    <input type="email" name="email" placeholder="Email" required>
+
+    <input type="tel" name="phone" placeholder="Phone" required>
+    <input type="text" name="pickup" placeholder="Pickup Location">
+
+    <input type="text" name="delivery" placeholder="Delivery Location">
+    <input type="number" name="weight" placeholder="Load Weight (lbs)">
+
+    <select name="equipment" required>
+      <option value="">Select Equipment Type</option>
+      <option value="Dry Van">Dry Van</option>
+      <option value="Reefer">Reefer</option>
+      <option value="Flatbed">Flatbed</option>
+      <option value="Step Deck">Step Deck</option>
+      <option value="Box Truck">Box Truck</option>
+      <option value="Power Only">Power Only</option>
+    </select>
+
+    <!-- FULL WIDTH -->
+    <textarea name="details" placeholder="Shipment Details"></textarea>
+
+    <!-- BUTTON -->
+    <button class="btn" type="submit">Submit Quote</button>
+
+  </form>
+
+</section>
+
+<footer>
+  <p>
+    <a href="index.html">Grand Freight Logistics LLC</a> | Houston, TX
+  </p>
+
+  <div class="footer-contact">
+    <p>📞 <a href="tel:18326169521">(832) 616-9521</a></p>
+    <p>✉️ <a href="mailto:loads@grandfreightlogisticsllc.com">loads@grandfreightlogisticsllc.com</a></p>
+  </div>
+</footer>
+
+<script src="/js/script.js"></script>
+
+</body>
+</html>

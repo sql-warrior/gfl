@@ -1,0 +1,139 @@
+/* ========================================
+   PAGE LAYOUT
+======================================== */
+
+body{
+    display:flex;
+    flex-direction:column;
+    min-height:100vh;
+}
+
+/* ========================================
+   FORM SECTION
+======================================== */
+
+.form-section{
+    flex:1;
+    padding:60px 20px 80px;
+    max-width:900px;
+    margin:auto;
+    width:100%;
+}
+
+/* ========================================
+   FORM CONTAINER (GRID)
+======================================== */
+
+form{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 6px 20px rgba(0,0,0,0.08);
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+
+/* ========================================
+   INPUTS
+======================================== */
+
+form input,
+form textarea,
+form select{
+    width:100%;
+    padding:14px;
+    border:1px solid #ccc;
+    border-radius:25px;
+    font-size:14px;
+    outline:none;
+    transition:all 0.2s ease;
+    background:white;
+}
+
+/* Remove dropdown default */
+form select{
+    appearance:none;
+    -webkit-appearance:none;
+    -moz-appearance:none;
+    cursor:pointer;
+}
+
+/* Focus effect */
+form input:focus,
+form textarea:focus,
+form select:focus{
+    border-color:#457b9d;
+    box-shadow:0 0 0 3px rgba(69,123,157,0.15);
+}
+
+/* ========================================
+   FULL WIDTH ELEMENTS
+======================================== */
+
+/* Textarea spans both columns */
+form textarea{
+    grid-column:span 2;
+    min-height:120px;
+    resize:vertical;
+}
+
+/* Button spans both columns */
+form .btn{
+    grid-column:span 2;
+    padding:14px;
+    border:none;
+    border-radius:30px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:all 0.3s ease;
+    background:#2c5364;
+    color:white;
+}
+
+/* Hover */
+form .btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 6px 15px rgba(0,0,0,0.2);
+    background:#1b3a4b;
+}
+
+/* Disabled */
+form .btn:disabled{
+    background:#999;
+    cursor:not-allowed;
+    transform:none;
+    box-shadow:none;
+}
+
+/* ========================================
+   HEADER
+======================================== */
+
+.page-header{
+    text-align:center;
+    padding:60px 20px;
+    background:#e9eef5;
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width:768px){
+
+    form{
+        grid-template-columns:1fr;
+    }
+
+    form textarea,
+    form .btn{
+        grid-column:span 1;
+    }
+
+    .form-section{
+        padding:40px 15px 60px;
+    }
+
+}
